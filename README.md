@@ -139,7 +139,7 @@ Note: Video processing can take significant time depending on the video length a
 - [Depth Anything 3 Paper](https://arxiv.org/abs/2406.09414)
 - [Depth Anything GitHub](https://github.com/LiheYoung/Depth-Anything)
 - [Griptape Nodes Documentation](https://docs.griptapenodes.com/)
-- [Griptape Discord](https://discord.gg/griptape)
+- [Griptape Discord](https://discord.com/invite/rpWWNmgGv9)
 
 ## License
 
